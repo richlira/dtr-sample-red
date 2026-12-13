@@ -14,7 +14,7 @@ cd dtr-sample-red
 ## Build
 
 ```bash
-npm run build
+npm run compile
 ```
 
 ## Test
@@ -26,7 +26,7 @@ npm test
 ## Usage
 
 ```bash
-node bin/greet.js --name Ada
+node bin/greet.js --who Ada
 ```
 
 It prints `Hello, Ada!`.
