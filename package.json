@@ -1,0 +1,12 @@
+{
+  "name": "dtr-sample-red",
+  "version": "1.1.0",
+  "description": "FIXTURE for Docs That Run: a tiny greeting CLI whose README went stale after a rename.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "greet": "bin/greet.js" },
+  "scripts": {
+    "compile": "node scripts/compile.js",
+    "test": "node --test"
+  }
+}
